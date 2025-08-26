@@ -1,0 +1,19 @@
+body{
+    background-color: hwb(0 100% 0%);
+}
+
+.header{
+    background-color:
+     rgb(95, 191, 215);
+
+}
+
+*{
+  margin: 0;  
+}
+
+p{
+    font-size: 15px;
+    font-family: cursive;
+}
+

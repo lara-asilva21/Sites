@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+font-family: cursive;
+color: rgb(204, 108, 154);
+background-color:rgb(238, 191, 218);
+padding:20px;
+max-width:1200px;
+margin: 0;
+
+}
+.header {
+background-color: rgb(207, 114, 187);
+color: rgb(189, 87, 159);
+padding: 2rem;
+text-align: center;
+border-radius: 80px;
+margin-bottom: 2rem;
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.7);
+}
+
+.header h1{
+font-size: 2.5rem;
+font-weight: 900;
+color: rgb(248, 211, 235);
+}
+.main{
+    background-color: rgb(247, 222, 241);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.section{
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid rgb(87, 8, 87);
+}
+
+.section h2{
+    color: deeppink;
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid rgb(189, 87, 159);
+    display: inline-block;
+}
+h1{
+    color: hotpink;
+    font-size: 2.5rem;
+    margin: 1rem 0;
+}
+h2{
+    color: indianred;
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+h3{
+    color: salmon;
+    font-size: 1.7rem;
+    margin:1rem 0;
+}
+h4{
+    color:rgb(173, 15, 118);
+    font-size: 1.4rem;
+    margin:1rem 0;
+}
+h5{
+    color:rgb(165, 112, 147);
+    font-size: 1.2rem;
+    margin:1rem 0;
+}
+h6{
+    color:rgb(197, 127, 172);
+    font-size: 1rem;
+    margin:1rem 0;
+}
+

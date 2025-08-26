@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* fundo */
+body{
+  font-family: cursive;
+  color:rgb(255, 251, 251);
+  background-color: rgb(246, 226, 232);
+  padding: 20px;
+  margin: 0;
+}
+
+
+/* para centralizar */
+.header{
+   align-items: center;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+
+}
+
+/* titulos maiores */
+.section h1{
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1;
+    text-align: center;
+    color:rgb(66, 2, 51);
+}
+
+/* imagem */
+.main h2{
+    text-align: center;
+    border-radius: 50%;
+}
+
+/* textos */
+.section {
+    color:#90637f; 
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #940e60;
+    display:inherit;  
+    text-align: center;
+}
+
+/Cabeçalho/
+h1 {
+    color: #ffffff;
+    font-size: 2.5rem;
+    margin: 1rem 0;
+}
+/* nome */
+h2 {
+    color: #4d163a;
+    font-size: 2rem;
+    margin: 1rem 0;
+}

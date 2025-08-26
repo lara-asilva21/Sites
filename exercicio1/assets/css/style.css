@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Borel&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Borel&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+body{
+    background-color: rgb(243, 225, 239);
+    color: rgb(222, 6, 172);
+}
+
+h1,p{
+    font-family: "Borel", cursive;
+  font-weight: 100;
+  font-style: normal;
+}
+
+
+
